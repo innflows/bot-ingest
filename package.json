@@ -1,0 +1,89 @@
+{
+  "name": "@innflows/bot-ingest",
+  "version": "0.2.0",
+  "description": "Official Innflows GEO & AEO Web Telemetry SDK: Frontend SPA & AI Search Referral Analytics (ChatGPT, Perplexity, Gemini, Claude) + Server/Edge AI Crawler Log Ingestion for Next.js, Express, Fastify & Cloudflare Workers.",
+  "license": "MIT",
+  "author": {
+    "name": "Innflows",
+    "email": "rd@innflows.com",
+    "url": "https://www.innflows.com"
+  },
+  "homepage": "https://www.innflows.com/platform/ai-visibility-monitoring",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/innflows/bot-ingest.git"
+  },
+  "bugs": {
+    "url": "https://github.com/innflows/bot-ingest/issues"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./browser": {
+      "types": "./dist/browser.d.ts",
+      "default": "./dist/browser.js"
+    },
+    "./express": {
+      "types": "./dist/express.d.ts",
+      "default": "./dist/express.js"
+    },
+    "./next": {
+      "types": "./dist/next.d.ts",
+      "default": "./dist/next.js"
+    },
+    "./edge": {
+      "types": "./dist/edge.d.ts",
+      "default": "./dist/edge.js"
+    },
+    "./fastify": {
+      "types": "./dist/fastify.d.ts",
+      "default": "./dist/fastify.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README_CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/sdk.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "geo",
+    "aeo",
+    "generative-engine-optimization",
+    "answer-engine-optimization",
+    "ai-analytics",
+    "ai-traffic",
+    "ai-referral",
+    "ai-bot",
+    "ai-crawlers",
+    "gptbot",
+    "oai-searchbot",
+    "claudebot",
+    "perplexitybot",
+    "nextjs-middleware",
+    "cloudflare-workers",
+    "web-analytics",
+    "innflows"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.2"
+  }
+}
