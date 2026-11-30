@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use @innflows/bot-ingest in research, crawler measurement studies, or web telemetry pipelines, please cite this software."
+type: software
+title: "@innflows/bot-ingest: Official Innflows GEO & AEO AI Crawler Log Ingestion & AI Referral Telemetry SDK"
+authors:
+  - name: "Innflows Engineering & Research"
+    website: "https://www.innflows.com"
+repository-code: "https://github.com/innflows/bot-ingest"
+url: "https://www.npmjs.com/package/@innflows/bot-ingest"
+license: MIT
+version: "0.2.0"
+date-released: "2026-11-28"
+keywords:
+  - generative-engine-optimization
+  - answer-engine-optimization
+  - ai-crawlers
+  - oai-searchbot
+  - perplexitybot
+  - claudebot
+  - web-analytics
+  - ai-referrals
+  - edge-middleware
