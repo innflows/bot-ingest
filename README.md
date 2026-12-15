@@ -173,10 +173,11 @@ location = /_innflows_bot_mirror {
 
 ## Companion GEO & AEO Open-Source Tools (`www.innflows.com`)
 
+- [**Free Online Website AI-Readiness Checker**](https://www.innflows.com/tools/ai-readiness-checker) — Zero-install browser check for `robots.txt` AI crawler rules, `/llms.txt` soft-404s, SSR HTML extractability, and `Schema.org` JSON-LD graphs (no signup).
 - [**`@innflows/ai-readiness-audit`**](https://github.com/innflows/website-ai-readiness-audit) — Zero-dependency CLI, GitHub Action & 5-Tool MCP Server to audit SSR HTML extractability, probe live Cloudflare/WAF AI crawler blocks, validate/generate `/llms.txt`, and inspect `Schema.org` `@id` entity graphs.
-- [**`innflows/awesome-geo-aeo`**](https://github.com/innflows/awesome-geo-aeo) — Curated GEO & AEO reference, 18-bot AI crawler list, production `robots.txt` / `llms.txt` templates & open CSV benchmarks.
-- [**`innflows/geo-aeo-papers`**](https://github.com/innflows/geo-aeo-papers) — 2023–2026 academic literature survey (34 annotated KDD/NeurIPS/ICLR/ACL/WWW/arXiv papers & BibTeX).
-- [**Innflows GEO Platform**](https://www.innflows.com/platform) — Prompt-level AI search citation monitoring, competitor benchmarking & 18-check website AI-readiness optimization.
+- [**`innflows/awesome-geo-aeo`**](https://github.com/innflows/awesome-geo-aeo) — Curated GEO & AEO reference, 18-bot AI crawler list, production `robots.txt` / `llms.txt` templates & open CSV benchmarks (including the [250-Website AI Crawler & Search Readiness Benchmark](https://www.innflows.com/blog/seo/state-of-ai-crawler-search-readiness-250-website-benchmark-2026) and [8 Technical GEO Audit Tools Compared](https://www.innflows.com/blog/seo/best-technical-geo-ai-readiness-audit-tools-2026)).
+- [**`innflows/geo-aeo-papers`**](https://github.com/innflows/geo-aeo-papers) — 2023–2026 academic literature survey (64 annotated KDD/NeurIPS/ICLR/ACL/WWW/arXiv papers & BibTeX).
+- [**Innflows GEO Platform**](https://www.innflows.com/platform) ([Innflows on G2](https://www.g2.com/products/innflows/reviews) · [Shopify App Store](https://apps.shopify.com/website-audit)) — Prompt-level AI search citation monitoring, competitor benchmarking & 18-check website AI-readiness optimization.
 
 ## License
 
